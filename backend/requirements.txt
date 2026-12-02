@@ -1,0 +1,13 @@
+# NISHA SUPERMARKET POS - backend dependencies (Stage 1)
+# Version ranges were chosen for compatibility with Python 3.11/3.12 and Django 5.2 LTS.
+# NOTE: these have NOT been install-tested by the author (no network in the build sandbox).
+Django>=5.2,<5.3
+djangorestframework>=3.16,<3.17
+djangorestframework-simplejwt>=5.5,<6.0
+django-filter>=25.1,<26.0
+django-cors-headers>=4.7,<5.0
+Pillow>=11.0
+reportlab>=4.2,<5.0
+python-dotenv>=1.0,<2.0
+# Optional (Windows only, for server-side raw printing to a named thermal printer):
+#   pip install pywin32

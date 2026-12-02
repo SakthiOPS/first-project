@@ -1,0 +1,329 @@
+sku,name,category,subcategory,brand,barcode,unit,pack_size,purchase_price,selling_price,tax_rate,min_stock,opening_stock,expiry_date,batch_number,offer_eligible,is_demo
+,Apple,Fruits,,,,kg,1 kg,187.0,220,0,5,25,,,yes,yes
+,Banana,Fruits,,,,kg,1 kg,51.0,60,0,5,25,,,yes,yes
+,Orange,Fruits,,,,kg,1 kg,93.5,110,0,5,25,,,yes,yes
+,Mango,Fruits,,,,kg,1 kg,119.0,140,0,5,25,,,yes,yes
+,Grapes Green,Fruits,,,,kg,1 kg,102.0,120,0,5,25,,,yes,yes
+,Pomegranate,Fruits,,,,kg,1 kg,153.0,180,0,5,25,,,yes,yes
+,Papaya,Fruits,,,,kg,1 kg,42.5,50,0,5,25,,,yes,yes
+,Watermelon,Fruits,,,,kg,1 kg,29.75,35,0,5,25,,,yes,yes
+,Pineapple,Fruits,,,,kg,1 kg,59.5,70,0,5,25,,,yes,yes
+,Guava,Fruits,,,,kg,1 kg,68.0,80,0,5,25,,,yes,yes
+,Sapota,Fruits,,,,kg,1 kg,76.5,90,0,5,25,,,yes,yes
+,Muskmelon,Fruits,,,,kg,1 kg,51.0,60,0,5,25,,,yes,yes
+,Tomato,Vegetables,,,,kg,1 kg,34.0,40,0,5,25,,,yes,yes
+,Onion,Vegetables,,,,kg,1 kg,29.75,35,0,5,25,,,yes,yes
+,Potato,Vegetables,,,,kg,1 kg,32.3,38,0,5,25,,,yes,yes
+,Carrot,Vegetables,,,,kg,1 kg,51.0,60,0,5,25,,,yes,yes
+,Beans,Vegetables,,,,kg,1 kg,59.5,70,0,5,25,,,yes,yes
+,Brinjal,Vegetables,,,,kg,1 kg,38.25,45,0,5,25,,,yes,yes
+,Cabbage,Vegetables,,,,kg,1 kg,25.5,30,0,5,25,,,yes,yes
+,Cauliflower,Vegetables,,,,kg,1 kg,42.5,50,0,5,25,,,yes,yes
+,Ladies Finger,Vegetables,,,,kg,1 kg,46.75,55,0,5,25,,,yes,yes
+,Cucumber,Vegetables,,,,kg,1 kg,29.75,35,0,5,25,,,yes,yes
+,Drumstick,Vegetables,,,,kg,1 kg,76.5,90,0,5,25,,,yes,yes
+,Beetroot,Vegetables,,,,kg,1 kg,42.5,50,0,5,25,,,yes,yes
+,Ponni Rice 1 kg,Rice,,,,pack,1 kg,52.7,62,5,10,40,,,yes,yes
+,Ponni Rice 5 kg,Rice,,,,pack,5 kg,255.0,300,5,10,40,,,yes,yes
+,Sona Masoori Rice 1 kg,Rice,,,,pack,1 kg,49.3,58,5,10,40,,,yes,yes
+,Sona Masoori Rice 10 kg,Rice,,,,pack,10 kg,476.0,560,5,10,40,,,yes,yes
+,Basmati Rice 1 kg,Rice,,,,pack,1 kg,102.0,120,5,10,40,,,yes,yes
+,Idli Rice 1 kg,Rice,,,,pack,1 kg,46.75,55,5,10,40,,,yes,yes
+,Raw Rice 1 kg,Rice,,,,pack,1 kg,42.5,50,5,10,40,,,yes,yes
+,Boiled Rice 1 kg,Rice,,,,pack,1 kg,44.2,52,5,10,40,,,yes,yes
+,Brown Rice 1 kg,Rice,,,,pack,1 kg,80.75,95,5,10,40,,,yes,yes
+,Rice Flour 1 kg,Rice,,,,pack,1 kg,40.8,48,5,10,40,,,yes,yes
+,Poha (Flattened Rice) 500 g,Rice,,,,pack,500 g,51.0,60,5,10,40,,,yes,yes
+,Ponni Rice 25 kg,Rice,,,,pack,25 kg,1232.5,1450,5,10,40,,,yes,yes
+,Toor Dal 1 kg,Grains and Pulses,,,,pack,1 kg,136.0,160,0,10,40,,,yes,yes
+,Moong Dal 1 kg,Grains and Pulses,,,,pack,1 kg,110.5,130,0,10,40,,,yes,yes
+,Urad Dal 1 kg,Grains and Pulses,,,,pack,1 kg,119.0,140,0,10,40,,,yes,yes
+,Chana Dal 1 kg,Grains and Pulses,,,,pack,1 kg,89.25,105,0,10,40,,,yes,yes
+,Masoor Dal 1 kg,Grains and Pulses,,,,pack,1 kg,80.75,95,0,10,40,,,yes,yes
+,Green Gram 1 kg,Grains and Pulses,,,,pack,1 kg,102.0,120,0,10,40,,,yes,yes
+,Chickpeas (Kabuli) 1 kg,Grains and Pulses,,,,pack,1 kg,119.0,140,0,10,40,,,yes,yes
+,Rajma 1 kg,Grains and Pulses,,,,pack,1 kg,127.5,150,0,10,40,,,yes,yes
+,Wheat Atta 1 kg,Grains and Pulses,,,,pack,1 kg,40.8,48,0,10,40,,,yes,yes
+,Ragi Flour 1 kg,Grains and Pulses,,,,pack,1 kg,59.5,70,0,10,40,,,yes,yes
+,Besan 1 kg,Grains and Pulses,,,,pack,1 kg,76.5,90,0,10,40,,,yes,yes
+,Sooji (Rava) 1 kg,Grains and Pulses,,,,pack,1 kg,44.2,52,0,10,40,,,yes,yes
+,Fortune Sunflower Oil 1 L,Cooking Oils,,Fortune,,pack,1 L,123.25,145,5,10,40,,,yes,yes
+,Gold Winner Sunflower Oil 1 L,Cooking Oils,,Gold Winner,,pack,1 L,127.5,150,5,10,40,,,yes,yes
+,Saffola Gold Blended Oil 1 L,Cooking Oils,,Saffola,,pack,1 L,161.5,190,5,10,40,,,yes,yes
+,Sundrop Sunflower Oil 1 L,Cooking Oils,,Sundrop,,pack,1 L,125.8,148,5,10,40,,,yes,yes
+,Dhara Groundnut Oil 1 L,Cooking Oils,,Dhara,,pack,1 L,182.75,215,5,10,40,,,yes,yes
+,Idhayam Gingelly Oil 500 ml,Cooking Oils,,Idhayam,,pack,500 ml,195.5,230,5,10,40,,,yes,yes
+,Parachute Coconut Oil 500 ml,Cooking Oils,,Parachute,,pack,500 ml,102.0,120,5,10,40,,,yes,yes
+,Freedom Sunflower Oil 1 L,Cooking Oils,,Freedom,,pack,1 L,124.1,146,5,10,40,,,yes,yes
+,Gemini Sunflower Oil 1 L,Cooking Oils,,Gemini,,pack,1 L,124.95,147,5,10,40,,,yes,yes
+,Patanjali Mustard Oil 1 L,Cooking Oils,,Patanjali,,pack,1 L,136.0,160,5,10,40,,,yes,yes
+,Fortune Rice Bran Oil 1 L,Cooking Oils,,Fortune,,pack,1 L,127.5,150,5,10,40,,,yes,yes
+,Iodised Salt 1 kg,Cooking Essentials,,,,pack,1 kg,21.25,25,5,10,40,,,yes,yes
+,Sugar 1 kg,Cooking Essentials,,,,pack,1 kg,38.25,45,5,10,40,,,yes,yes
+,Turmeric Powder 100 g,Cooking Essentials,,,,pack,100 g,29.75,35,5,10,40,,,yes,yes
+,Red Chilli Powder 200 g,Cooking Essentials,,,,pack,200 g,46.75,55,5,10,40,,,yes,yes
+,Coriander Powder 200 g,Cooking Essentials,,,,pack,200 g,38.25,45,5,10,40,,,yes,yes
+,Mustard Seeds 100 g,Cooking Essentials,,,,pack,100 g,25.5,30,5,10,40,,,yes,yes
+,Cumin Seeds 100 g,Cooking Essentials,,,,pack,100 g,51.0,60,5,10,40,,,yes,yes
+,Tamarind 250 g,Cooking Essentials,,,,pack,250 g,46.75,55,5,10,40,,,yes,yes
+,Jaggery 500 g,Cooking Essentials,,,,pack,500 g,59.5,70,5,10,40,,,yes,yes
+,Black Pepper 100 g,Cooking Essentials,,,,pack,100 g,76.5,90,5,10,40,,,yes,yes
+,Sambar Powder 200 g,Cooking Essentials,,,,pack,200 g,55.25,65,5,10,40,,,yes,yes
+,Garam Masala 100 g,Cooking Essentials,,,,pack,100 g,63.75,75,5,10,40,,,yes,yes
+,Potato Chips Classic Salted,Snacks,,,,pack,30 g,8.5,10,5,10,40,,,yes,yes
+,Potato Chips Masala,Snacks,,,,pack,50 g,21.25,25,12,10,40,,,yes,yes
+,Corn Puffs Masala,Snacks,,,,pack,100 g,34.0,40,5,10,40,,,yes,yes
+,Aloo Bhujia,Snacks,,,,pack,200 g,34.0,40,12,10,40,,,yes,yes
+,Mixture,Snacks,,,,pack,30 g,46.75,55,5,10,40,,,yes,yes
+,Murukku,Snacks,,,,pack,50 g,59.5,70,12,10,40,,,yes,yes
+,Ribbon Pakoda,Snacks,,,,pack,100 g,8.5,10,5,10,40,,,yes,yes
+,Banana Chips,Snacks,,,,pack,200 g,21.25,25,12,10,40,,,yes,yes
+,Tapioca Chips,Snacks,,,,pack,30 g,34.0,40,5,10,40,,,yes,yes
+,Peanut Chikki,Snacks,,,,pack,50 g,34.0,40,12,10,40,,,yes,yes
+,Roasted Peanuts,Snacks,,,,pack,100 g,46.75,55,5,10,40,,,yes,yes
+,Salted Cashew,Snacks,,,,pack,200 g,59.5,70,12,10,40,,,yes,yes
+,Popcorn Butter,Snacks,,,,pack,30 g,8.5,10,5,10,40,,,yes,yes
+,Namkeen Sev,Snacks,,,,pack,50 g,21.25,25,12,10,40,,,yes,yes
+,Khakhra,Snacks,,,,pack,100 g,34.0,40,5,10,40,,,yes,yes
+,Nachos Cheese,Snacks,,,,pack,200 g,34.0,40,12,10,40,,,yes,yes
+,Roasted Chana,Snacks,,,,pack,30 g,46.75,55,5,10,40,,,yes,yes
+,Dry Fruit Mixture,Snacks,,,,pack,50 g,59.5,70,12,10,40,,,yes,yes
+,Pani Puri Kit,Snacks,,,,pack,100 g,8.5,10,5,10,40,,,yes,yes
+,Instant Noodles Masala,Snacks,,,,pack,200 g,21.25,25,12,10,40,,,yes,yes
+,Instant Noodles Chicken,Snacks,,,,pack,30 g,34.0,40,5,10,40,,,yes,yes
+,Cup Noodles,Snacks,,,,pack,50 g,34.0,40,12,10,40,,,yes,yes
+,Rice Murukku,Snacks,,,,pack,100 g,46.75,55,5,10,40,,,yes,yes
+,Thattai,Snacks,,,,pack,200 g,59.5,70,12,10,40,,,yes,yes
+,Kara Boondi,Snacks,,,,pack,30 g,8.5,10,5,10,40,,,yes,yes
+,Omapodi,Snacks,,,,pack,50 g,21.25,25,12,10,40,,,yes,yes
+,Corn Flakes Snack,Snacks,,,,pack,100 g,34.0,40,5,10,40,,,yes,yes
+,Soya Sticks,Snacks,,,,pack,200 g,34.0,40,12,10,40,,,yes,yes
+,Tortilla Chips,Snacks,,,,pack,30 g,46.75,55,5,10,40,,,yes,yes
+,Cream Roll,Snacks,,,,pack,50 g,59.5,70,12,10,40,,,yes,yes
+,Parle-G Biscuit,Biscuits,,Parle,,pack,100 g,25.5,30,18,10,40,,,yes,yes
+,Good Day Butter Biscuit,Biscuits,,Britannia,,pack,100 g,8.5,10,18,10,40,,,yes,yes
+,Marie Gold Biscuit,Biscuits,,Britannia,,pack,100 g,8.5,10,18,10,40,,,yes,yes
+,Oreo Biscuit,Biscuits,,Mondelez,,pack,100 g,42.5,50,18,10,40,,,yes,yes
+,Dark Fantasy Biscuit,Biscuits,,Sunfeast,,pack,100 g,25.5,30,18,10,40,,,yes,yes
+,Monaco Biscuit,Biscuits,,Parle,,pack,100 g,17.0,20,18,10,40,,,yes,yes
+,Bourbon Biscuit,Biscuits,,Britannia,,pack,100 g,25.5,30,18,10,40,,,yes,yes
+,50-50 Biscuit,Biscuits,,Britannia,,pack,100 g,8.5,10,18,10,40,,,yes,yes
+,Krackjack Biscuit,Biscuits,,Parle,,pack,100 g,42.5,50,18,10,40,,,yes,yes
+,Little Hearts Biscuit,Biscuits,,Britannia,,pack,100 g,34.0,40,18,10,40,,,yes,yes
+,Milk Bikis Biscuit,Biscuits,,Britannia,,pack,100 g,8.5,10,18,10,40,,,yes,yes
+,Mom's Magic Biscuit,Biscuits,,Sunfeast,,pack,100 g,17.0,20,18,10,40,,,yes,yes
+,Choco Chip Cookies Biscuit,Biscuits,,Unibic,,pack,100 g,34.0,40,18,10,40,,,yes,yes
+,Butter Delite Biscuit,Biscuits,,Priyagold,,pack,100 g,34.0,40,18,10,40,,,yes,yes
+,Cream Biscuit Biscuit,Biscuits,,Cremica,,pack,100 g,34.0,40,18,10,40,,,yes,yes
+,Aavin Toned Milk 500 ml,Dairy Products,Milk,Aavin,,pack,500 ml,23.8,28,0,20,60,,,yes,yes
+,Aavin Toned Milk 1 L,Dairy Products,Milk,Aavin,,pack,1 L,45.9,54,0,20,60,,,yes,yes
+,Aavin Full Cream Milk 500 ml,Dairy Products,Milk,Aavin,,pack,500 ml,23.8,28,0,20,60,,,yes,yes
+,Aavin Full Cream Milk 1 L,Dairy Products,Milk,Aavin,,pack,1 L,45.9,54,0,20,60,,,yes,yes
+,Aavin Curd 200 g,Dairy Products,Curd,Aavin,,pack,200 g,17.0,20,0,10,40,,,yes,yes
+,Aavin Curd 400 g,Dairy Products,Curd,Aavin,,pack,400 g,32.3,38,0,10,40,,,yes,yes
+,Aavin Curd 500 g,Dairy Products,Curd,Aavin,,pack,500 g,38.25,45,0,10,40,,,yes,yes
+,Aavin Paneer 200 g,Dairy Products,Paneer,Aavin,,pack,200 g,72.25,85,5,10,40,,,yes,yes
+,Aavin Butter 100 g,Dairy Products,Butter,Aavin,,pack,100 g,49.3,58,12,10,40,,,yes,yes
+,Aavin Butter 500 g,Dairy Products,Butter,Aavin,,pack,500 g,242.25,285,12,10,40,,,yes,yes
+,Aavin Cheese Slices 200 g,Dairy Products,Cheese,Aavin,,pack,200 g,110.5,130,12,10,40,,,yes,yes
+,Aavin Ghee 200 ml,Dairy Products,Ghee,Aavin,,pack,200 ml,119.0,140,12,10,40,,,yes,yes
+,Aavin Ghee 500 ml,Dairy Products,Ghee,Aavin,,pack,500 ml,272.0,320,12,10,40,,,yes,yes
+,Amul Toned Milk 500 ml,Dairy Products,Milk,Amul,,pack,500 ml,23.8,28,0,20,60,,,yes,yes
+,Amul Toned Milk 1 L,Dairy Products,Milk,Amul,,pack,1 L,45.9,54,0,20,60,,,yes,yes
+,Amul Full Cream Milk 500 ml,Dairy Products,Milk,Amul,,pack,500 ml,23.8,28,0,20,60,,,yes,yes
+,Amul Full Cream Milk 1 L,Dairy Products,Milk,Amul,,pack,1 L,45.9,54,0,20,60,,,yes,yes
+,Amul Curd 200 g,Dairy Products,Curd,Amul,,pack,200 g,17.0,20,0,10,40,,,yes,yes
+,Amul Curd 400 g,Dairy Products,Curd,Amul,,pack,400 g,32.3,38,0,10,40,,,yes,yes
+,Amul Curd 500 g,Dairy Products,Curd,Amul,,pack,500 g,38.25,45,0,10,40,,,yes,yes
+,Amul Paneer 200 g,Dairy Products,Paneer,Amul,,pack,200 g,72.25,85,5,10,40,,,yes,yes
+,Amul Butter 100 g,Dairy Products,Butter,Amul,,pack,100 g,49.3,58,12,10,40,,,yes,yes
+,Amul Butter 500 g,Dairy Products,Butter,Amul,,pack,500 g,242.25,285,12,10,40,,,yes,yes
+,Amul Cheese Slices 200 g,Dairy Products,Cheese,Amul,,pack,200 g,110.5,130,12,10,40,,,yes,yes
+,Amul Ghee 200 ml,Dairy Products,Ghee,Amul,,pack,200 ml,119.0,140,12,10,40,,,yes,yes
+,Amul Ghee 500 ml,Dairy Products,Ghee,Amul,,pack,500 ml,272.0,320,12,10,40,,,yes,yes
+,Heritage Toned Milk 500 ml,Dairy Products,Milk,Heritage,,pack,500 ml,23.8,28,0,20,60,,,yes,yes
+,Heritage Toned Milk 1 L,Dairy Products,Milk,Heritage,,pack,1 L,45.9,54,0,20,60,,,yes,yes
+,Heritage Full Cream Milk 500 ml,Dairy Products,Milk,Heritage,,pack,500 ml,23.8,28,0,20,60,,,yes,yes
+,Heritage Full Cream Milk 1 L,Dairy Products,Milk,Heritage,,pack,1 L,45.9,54,0,20,60,,,yes,yes
+,Heritage Curd 200 g,Dairy Products,Curd,Heritage,,pack,200 g,17.0,20,0,10,40,,,yes,yes
+,Heritage Curd 400 g,Dairy Products,Curd,Heritage,,pack,400 g,32.3,38,0,10,40,,,yes,yes
+,Heritage Curd 500 g,Dairy Products,Curd,Heritage,,pack,500 g,38.25,45,0,10,40,,,yes,yes
+,Heritage Paneer 200 g,Dairy Products,Paneer,Heritage,,pack,200 g,72.25,85,5,10,40,,,yes,yes
+,Heritage Butter 100 g,Dairy Products,Butter,Heritage,,pack,100 g,49.3,58,12,10,40,,,yes,yes
+,Heritage Butter 500 g,Dairy Products,Butter,Heritage,,pack,500 g,242.25,285,12,10,40,,,yes,yes
+,Heritage Cheese Slices 200 g,Dairy Products,Cheese,Heritage,,pack,200 g,110.5,130,12,10,40,,,yes,yes
+,Heritage Ghee 200 ml,Dairy Products,Ghee,Heritage,,pack,200 ml,119.0,140,12,10,40,,,yes,yes
+,Heritage Ghee 500 ml,Dairy Products,Ghee,Heritage,,pack,500 ml,272.0,320,12,10,40,,,yes,yes
+,Arokya Toned Milk 500 ml,Dairy Products,Milk,Arokya,,pack,500 ml,23.8,28,0,20,60,,,yes,yes
+,Arokya Toned Milk 1 L,Dairy Products,Milk,Arokya,,pack,1 L,45.9,54,0,20,60,,,yes,yes
+,Arokya Full Cream Milk 500 ml,Dairy Products,Milk,Arokya,,pack,500 ml,23.8,28,0,20,60,,,yes,yes
+,Arokya Full Cream Milk 1 L,Dairy Products,Milk,Arokya,,pack,1 L,45.9,54,0,20,60,,,yes,yes
+,Arokya Curd 200 g,Dairy Products,Curd,Arokya,,pack,200 g,17.0,20,0,10,40,,,yes,yes
+,Arokya Curd 400 g,Dairy Products,Curd,Arokya,,pack,400 g,32.3,38,0,10,40,,,yes,yes
+,Arokya Curd 500 g,Dairy Products,Curd,Arokya,,pack,500 g,38.25,45,0,10,40,,,yes,yes
+,Arokya Paneer 200 g,Dairy Products,Paneer,Arokya,,pack,200 g,72.25,85,5,10,40,,,yes,yes
+,Arokya Butter 100 g,Dairy Products,Butter,Arokya,,pack,100 g,49.3,58,12,10,40,,,yes,yes
+,Arokya Butter 500 g,Dairy Products,Butter,Arokya,,pack,500 g,242.25,285,12,10,40,,,yes,yes
+,Arokya Cheese Slices 200 g,Dairy Products,Cheese,Arokya,,pack,200 g,110.5,130,12,10,40,,,yes,yes
+,Arokya Ghee 200 ml,Dairy Products,Ghee,Arokya,,pack,200 ml,119.0,140,12,10,40,,,yes,yes
+,Arokya Ghee 500 ml,Dairy Products,Ghee,Arokya,,pack,500 ml,272.0,320,12,10,40,,,yes,yes
+,White Bread,Bakery Products,,,,pcs,,12.75,15,5,5,20,,,yes,yes
+,Brown Bread,Bakery Products,,,,pcs,,19.55,23,5,5,20,,,yes,yes
+,Sweet Bread,Bakery Products,,,,pcs,,26.35,31,5,5,20,,,yes,yes
+,Milk Bread,Bakery Products,,,,pcs,,33.15,39,5,5,20,,,yes,yes
+,Burger Buns,Bakery Products,,,,pcs,,39.95,47,5,5,20,,,yes,yes
+,Hot Dog Buns,Bakery Products,,,,pcs,,46.75,55,5,5,20,,,yes,yes
+,Pav,Bakery Products,,,,pcs,,53.55,63,5,5,20,,,yes,yes
+,Rusk,Bakery Products,,,,pcs,,12.75,15,5,5,20,,,yes,yes
+,Plain Cake,Bakery Products,,,,pcs,,19.55,23,12,5,20,,,yes,yes
+,Fruit Cake,Bakery Products,,,,pcs,,26.35,31,12,5,20,,,yes,yes
+,Chocolate Cake Slice,Bakery Products,,,,pcs,,33.15,39,12,5,20,,,yes,yes
+,Cream Bun,Bakery Products,,,,pcs,,39.95,47,12,5,20,,,yes,yes
+,Jam Bun,Bakery Products,,,,pcs,,46.75,55,12,5,20,,,yes,yes
+,Veg Puff,Bakery Products,,,,pcs,,53.55,63,12,5,20,,,yes,yes
+,Egg Puff,Bakery Products,,,,pcs,,12.75,15,12,5,20,,,yes,yes
+,Cookies Butter,Bakery Products,,,,pcs,,19.55,23,12,5,20,,,yes,yes
+,Cookies Choco,Bakery Products,,,,pcs,,26.35,31,12,5,20,,,yes,yes
+,Muffin,Bakery Products,,,,pcs,,33.15,39,12,5,20,,,yes,yes
+,Doughnut,Bakery Products,,,,pcs,,39.95,47,12,5,20,,,yes,yes
+,Pizza Base,Bakery Products,,,,pcs,,46.75,55,12,5,20,,,yes,yes
+,Tea Powder 250 g,Beverages,,,,pack,250 g,102.0,120,12,10,40,,,yes,yes
+,Instant Coffee 50 g,Beverages,,,,pack,50 g,127.5,150,12,10,40,,,yes,yes
+,Orange Juice 200 ml,Beverages,,,,pack,200 ml,34.0,40,12,10,40,,,yes,yes
+,Mango Drink 200 ml,Beverages,,,,pack,200 ml,17.0,20,12,10,40,,,yes,yes
+,Cola 750 ml,Beverages,,,,pack,750 ml,34.0,40,12,10,40,,,yes,yes
+,Lemon Soda 300 ml,Beverages,,,,pack,300 ml,17.0,20,12,10,40,,,yes,yes
+,Packaged Drinking Water 1 L,Beverages,,,,pack,1 L,17.0,20,18,10,40,,,yes,yes
+,Malt Health Drink 500 g,Beverages,,,,pack,500 g,238.0,280,12,10,40,,,yes,yes
+,Chocolate Health Drink 500 g,Beverages,,,,pack,500 g,221.0,260,12,10,40,,,yes,yes
+,Coconut Water 200 ml,Beverages,,,,pack,200 ml,34.0,40,18,10,40,,,yes,yes
+,Milk Chocolate Bar,Chocolates and Confectionery,,,,pcs,,34.0,40,18,10,40,,,yes,yes
+,Dark Chocolate Bar,Chocolates and Confectionery,,,,pcs,,76.5,90,18,10,40,,,yes,yes
+,Chocolate Wafer,Chocolates and Confectionery,,,,pcs,,8.5,10,18,10,40,,,yes,yes
+,Caramel Toffee,Chocolates and Confectionery,,,,pcs,,4.25,5,18,10,40,,,yes,yes
+,Mint Candy,Chocolates and Confectionery,,,,pcs,,1.7,2,18,10,40,,,yes,yes
+,Jelly Candy Pack,Chocolates and Confectionery,,,,pcs,,17.0,20,18,10,40,,,yes,yes
+,Chocolate Eclairs Pack,Chocolates and Confectionery,,,,pcs,,42.5,50,18,10,40,,,yes,yes
+,Lollipop,Chocolates and Confectionery,,,,pcs,,4.25,5,18,10,40,,,yes,yes
+,Gems Candy,Chocolates and Confectionery,,,,pcs,,8.5,10,18,10,40,,,yes,yes
+,Hazelnut Spread,Chocolates and Confectionery,,,,pcs,,153.0,180,18,10,40,,,yes,yes
+,Beauty Soap (demo),Personal Care,Soap,,,pcs,,25.5,30,18,10,40,,,yes,yes
+,Antiseptic Soap (demo),Personal Care,Soap,,,pcs,,35.7,42,18,10,40,,,yes,yes
+,Sandal Soap (demo),Personal Care,Soap,,,pcs,,45.9,54,18,10,40,,,yes,yes
+,Neem Soap (demo),Personal Care,Soap,,,pcs,,56.1,66,18,10,40,,,yes,yes
+,Glycerin Soap (demo),Personal Care,Soap,,,pcs,,66.3,78,18,10,40,,,yes,yes
+,Lemon Soap (demo),Personal Care,Soap,,,pcs,,76.5,90,18,10,40,,,yes,yes
+,Baby Soap (demo),Personal Care,Soap,,,pcs,,86.7,102,18,10,40,,,yes,yes
+,Coconut Soap (demo),Personal Care,Soap,,,pcs,,96.9,114,18,10,40,,,yes,yes
+,Aloe Soap (demo),Personal Care,Soap,,,pcs,,107.1,126,18,10,40,,,yes,yes
+,Charcoal Soap (demo),Personal Care,Soap,,,pcs,,117.3,138,18,10,40,,,yes,yes
+,Anti-Dandruff Shampoo (demo),Personal Care,Shampoo,,,pcs,,25.5,30,18,10,40,,,yes,yes
+,Herbal Shampoo (demo),Personal Care,Shampoo,,,pcs,,35.7,42,18,10,40,,,yes,yes
+,Silky Shampoo (demo),Personal Care,Shampoo,,,pcs,,45.9,54,18,10,40,,,yes,yes
+,Sachet Shampoo (demo),Personal Care,Shampoo,,,pcs,,56.1,66,18,10,40,,,yes,yes
+,Kids Shampoo (demo),Personal Care,Shampoo,,,pcs,,66.3,78,18,10,40,,,yes,yes
+,Hair Oil Coconut (demo),Personal Care,Shampoo,,,pcs,,76.5,90,18,10,40,,,yes,yes
+,Hair Oil Amla (demo),Personal Care,Shampoo,,,pcs,,86.7,102,18,10,40,,,yes,yes
+,Conditioner (demo),Personal Care,Shampoo,,,pcs,,96.9,114,18,10,40,,,yes,yes
+,Hair Serum (demo),Personal Care,Shampoo,,,pcs,,107.1,126,18,10,40,,,yes,yes
+,Hair Gel (demo),Personal Care,Shampoo,,,pcs,,117.3,138,18,10,40,,,yes,yes
+,Toothpaste Fresh Gel (demo),Personal Care,Oral Care,,,pcs,,25.5,30,18,10,40,,,yes,yes
+,Toothpaste Herbal (demo),Personal Care,Oral Care,,,pcs,,35.7,42,18,10,40,,,yes,yes
+,Toothpaste Whitening (demo),Personal Care,Oral Care,,,pcs,,45.9,54,18,10,40,,,yes,yes
+,Toothbrush Soft (demo),Personal Care,Oral Care,,,pcs,,56.1,66,18,10,40,,,yes,yes
+,Toothbrush Medium (demo),Personal Care,Oral Care,,,pcs,,66.3,78,18,10,40,,,yes,yes
+,Mouthwash (demo),Personal Care,Oral Care,,,pcs,,76.5,90,18,10,40,,,yes,yes
+,Tongue Cleaner (demo),Personal Care,Oral Care,,,pcs,,86.7,102,18,10,40,,,yes,yes
+,Dental Floss (demo),Personal Care,Oral Care,,,pcs,,96.9,114,18,10,40,,,yes,yes
+,Toothpaste Kids (demo),Personal Care,Oral Care,,,pcs,,107.1,126,18,10,40,,,yes,yes
+,Toothpowder (demo),Personal Care,Oral Care,,,pcs,,117.3,138,18,10,40,,,yes,yes
+,Face Wash (demo),Personal Care,Skin Care,,,pcs,,25.5,30,18,10,40,,,yes,yes
+,Moisturiser Cream (demo),Personal Care,Skin Care,,,pcs,,35.7,42,18,10,40,,,yes,yes
+,Body Lotion (demo),Personal Care,Skin Care,,,pcs,,45.9,54,18,10,40,,,yes,yes
+,Sunscreen (demo),Personal Care,Skin Care,,,pcs,,56.1,66,18,10,40,,,yes,yes
+,Talcum Powder (demo),Personal Care,Skin Care,,,pcs,,66.3,78,18,10,40,,,yes,yes
+,Lip Balm (demo),Personal Care,Skin Care,,,pcs,,76.5,90,18,10,40,,,yes,yes
+,Face Pack (demo),Personal Care,Skin Care,,,pcs,,86.7,102,18,10,40,,,yes,yes
+,Petroleum Jelly (demo),Personal Care,Skin Care,,,pcs,,96.9,114,18,10,40,,,yes,yes
+,Deodorant (demo),Personal Care,Skin Care,,,pcs,,107.1,126,18,10,40,,,yes,yes
+,Shaving Cream (demo),Personal Care,Skin Care,,,pcs,,117.3,138,18,10,40,,,yes,yes
+,Detergent Powder 1 kg,Household Cleaning,,,,pcs,,21.25,25,18,10,40,,,yes,yes
+,Detergent Powder 500 g,Household Cleaning,,,,pcs,,28.9,34,18,10,40,,,yes,yes
+,Liquid Detergent 1 L,Household Cleaning,,,,pcs,,36.55,43,18,10,40,,,yes,yes
+,Dishwash Liquid 500 ml,Household Cleaning,,,,pcs,,44.2,52,18,10,40,,,yes,yes
+,Dishwash Bar,Household Cleaning,,,,pcs,,51.85,61,18,10,40,,,yes,yes
+,Floor Cleaner 1 L,Household Cleaning,,,,pcs,,59.5,70,18,10,40,,,yes,yes
+,Toilet Cleaner 500 ml,Household Cleaning,,,,pcs,,67.15,79,18,10,40,,,yes,yes
+,Glass Cleaner,Household Cleaning,,,,pcs,,74.8,88,18,10,40,,,yes,yes
+,Bathroom Cleaner,Household Cleaning,,,,pcs,,82.45,97,18,10,40,,,yes,yes
+,Phenyl 1 L,Household Cleaning,,,,pcs,,90.1,106,18,10,40,,,yes,yes
+,Bleach,Household Cleaning,,,,pcs,,97.75,115,18,10,40,,,yes,yes
+,Scrub Pad,Household Cleaning,,,,pcs,,105.4,124,18,10,40,,,yes,yes
+,Garbage Bags,Household Cleaning,,,,pcs,,113.05,133,18,10,40,,,yes,yes
+,Naphthalene Balls,Household Cleaning,,,,pcs,,120.7,142,18,10,40,,,yes,yes
+,Room Freshener,Household Cleaning,,,,pcs,,128.35,151,18,10,40,,,yes,yes
+,Mosquito Coil,Household Cleaning,,,,pcs,,136.0,160,18,10,40,,,yes,yes
+,Mosquito Repellent Liquid,Household Cleaning,,,,pcs,,143.65,169,18,10,40,,,yes,yes
+,Washing Soap Bar,Household Cleaning,,,,pcs,,151.3,178,18,10,40,,,yes,yes
+,Fabric Softener,Household Cleaning,,,,pcs,,158.95,187,18,10,40,,,yes,yes
+,Cleaning Brush,Household Cleaning,,,,pcs,,166.6,196,18,10,40,,,yes,yes
+,Baby Diapers S,Baby Care,,,,pack,,68.0,80,18,10,40,,,yes,yes
+,Baby Diapers M,Baby Care,,,,pack,,102.0,120,18,10,40,,,yes,yes
+,Baby Diapers L,Baby Care,,,,pack,,136.0,160,18,10,40,,,yes,yes
+,Baby Wipes,Baby Care,,,,pack,,170.0,200,18,10,40,,,yes,yes
+,Baby Powder,Baby Care,,,,pack,,204.0,240,18,10,40,,,yes,yes
+,Baby Oil,Baby Care,,,,pack,,238.0,280,18,10,40,,,yes,yes
+,Baby Lotion,Baby Care,,,,pack,,272.0,320,18,10,40,,,yes,yes
+,Baby Shampoo,Baby Care,,,,pack,,306.0,360,18,10,40,,,yes,yes
+,Infant Cereal,Baby Care,,,,pack,,340.0,400,18,10,40,,,yes,yes
+,Feeding Bottle,Baby Care,,,,pack,,374.0,440,18,10,40,,,yes,yes
+,Frozen Green Peas,Frozen Foods,,,,pack,,51.0,60,12,10,40,,,yes,yes
+,Frozen Sweet Corn,Frozen Foods,,,,pack,,66.3,78,12,10,40,,,yes,yes
+,Frozen Mixed Veg,Frozen Foods,,,,pack,,81.6,96,12,10,40,,,yes,yes
+,Frozen French Fries,Frozen Foods,,,,pack,,96.9,114,12,10,40,,,yes,yes
+,Frozen Paratha,Frozen Foods,,,,pack,,112.2,132,12,10,40,,,yes,yes
+,Frozen Veg Nuggets,Frozen Foods,,,,pack,,127.5,150,12,10,40,,,yes,yes
+,Frozen Samosa,Frozen Foods,,,,pack,,142.8,168,12,10,40,,,yes,yes
+,Ice Cream Vanilla Tub,Frozen Foods,,,,pack,,158.1,186,12,10,40,,,yes,yes
+,Ice Cream Choco Bar,Frozen Foods,,,,pack,,173.4,204,12,10,40,,,yes,yes
+,Frozen Chicken Nuggets,Frozen Foods,,,,pack,,188.7,222,12,10,40,,,yes,yes
+,Notebook 100 Pages,Stationery,,,,pcs,,6.8,8,12,10,40,,,yes,yes
+,Notebook 200 Pages,Stationery,,,,pcs,,14.45,17,12,10,40,,,yes,yes
+,Ball Pen Blue,Stationery,,,,pcs,,22.1,26,12,10,40,,,yes,yes
+,Ball Pen Black,Stationery,,,,pcs,,29.75,35,12,10,40,,,yes,yes
+,Pencil Pack,Stationery,,,,pcs,,37.4,44,12,10,40,,,yes,yes
+,Eraser,Stationery,,,,pcs,,45.05,53,12,10,40,,,yes,yes
+,Sharpener,Stationery,,,,pcs,,52.7,62,12,10,40,,,yes,yes
+,Geometry Box,Stationery,,,,pcs,,60.35,71,12,10,40,,,yes,yes
+,Glue Stick,Stationery,,,,pcs,,68.0,80,12,10,40,,,yes,yes
+,Marker Pen,Stationery,,,,pcs,,75.65,89,12,10,40,,,yes,yes
+,Camphor,Pooja Essentials,,,,pcs,,8.5,10,5,10,40,,,yes,yes
+,Agarbatti Pack,Pooja Essentials,,,,pcs,,15.3,18,5,10,40,,,yes,yes
+,Pooja Oil 500 ml,Pooja Essentials,,,,pcs,,22.1,26,5,10,40,,,yes,yes
+,Cotton Wicks,Pooja Essentials,,,,pcs,,28.9,34,5,10,40,,,yes,yes
+,Kumkum,Pooja Essentials,,,,pcs,,35.7,42,5,10,40,,,yes,yes
+,Turmeric (Pooja),Pooja Essentials,,,,pcs,,42.5,50,5,10,40,,,yes,yes
+,Sandal Powder,Pooja Essentials,,,,pcs,,49.3,58,5,10,40,,,yes,yes
+,Pooja Matchbox,Pooja Essentials,,,,pcs,,56.1,66,5,10,40,,,yes,yes
+,Sambrani Cups,Pooja Essentials,,,,pcs,,62.9,74,5,10,40,,,yes,yes
+,Coconut,Pooja Essentials,,,,pcs,,69.7,82,5,10,40,,,yes,yes
+,Dog Food Dry 1 kg,Pet Care,,,,pcs,,51.0,60,18,10,40,,,yes,yes
+,Dog Food Wet,Pet Care,,,,pcs,,80.75,95,18,10,40,,,yes,yes
+,Cat Food Dry 1 kg,Pet Care,,,,pcs,,110.5,130,18,10,40,,,yes,yes
+,Cat Litter,Pet Care,,,,pcs,,140.25,165,18,10,40,,,yes,yes
+,Pet Shampoo,Pet Care,,,,pcs,,170.0,200,18,10,40,,,yes,yes
+,Dog Biscuits,Pet Care,,,,pcs,,199.75,235,18,10,40,,,yes,yes
+,Pet Bowl,Pet Care,,,,pcs,,229.5,270,18,10,40,,,yes,yes
+,Dog Leash,Pet Care,,,,pcs,,259.25,305,18,10,40,,,yes,yes
+,Bird Seed Mix,Pet Care,,,,pcs,,289.0,340,18,10,40,,,yes,yes
+,Fish Food,Pet Care,,,,pcs,,318.75,375,18,10,40,,,yes,yes
+,LED Bulb 9W,Home Essentials,,,,pcs,,17.0,20,18,10,40,,,yes,yes
+,Matchbox Pack,Home Essentials,,,,pcs,,38.25,45,18,10,40,,,yes,yes
+,Candles Pack,Home Essentials,,,,pcs,,59.5,70,18,10,40,,,yes,yes
+,Batteries AA Pack,Home Essentials,,,,pcs,,80.75,95,18,10,40,,,yes,yes
+,Extension Board,Home Essentials,,,,pcs,,102.0,120,18,10,40,,,yes,yes
+,Plastic Bucket,Home Essentials,,,,pcs,,123.25,145,18,10,40,,,yes,yes
+,Plastic Mug,Home Essentials,,,,pcs,,144.5,170,18,10,40,,,yes,yes
+,Steel Water Bottle,Home Essentials,,,,pcs,,165.75,195,18,10,40,,,yes,yes
+,Lunch Box,Home Essentials,,,,pcs,,187.0,220,18,10,40,,,yes,yes
+,Dustbin Small,Home Essentials,,,,pcs,,208.25,245,18,10,40,,,yes,yes

@@ -1,0 +1,19 @@
+# secrets and local config
+.env
+.env.local
+# python
+__pycache__/
+*.pyc
+.venv/
+db.sqlite3
+staticfiles/
+# uploaded media
+backend/media/
+# node
+node_modules/
+dist/
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

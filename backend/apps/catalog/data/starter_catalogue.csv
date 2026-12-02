@@ -1,0 +1,251 @@
+sku,name,category,subcategory,brand,barcode,unit,pack_size,purchase_price,selling_price,tax_rate,min_stock,opening_stock,expiry_date,batch_number,offer_eligible,is_demo
+FRU-001,NISHA Fresh Apple Shimla 1 kg,Fruits,,NISHA Fresh,,kg,1 kg,187.0,220,0,5,25,,,yes,yes
+FRU-002,NISHA Fresh Banana Robusta 1 dozen,Fruits,,NISHA Fresh,,kg,1 dozen,51.0,60,0,5,25,,,yes,yes
+FRU-003,NISHA Fresh Orange Nagpur 1 kg,Fruits,,NISHA Fresh,,kg,1 kg,93.5,110,0,5,25,,,yes,yes
+FRU-004,NISHA Fresh Grapes Green Seedless 500 g,Fruits,,NISHA Fresh,,kg,500 g,59.5,70,0,5,25,,,yes,yes
+FRU-005,NISHA Fresh Pomegranate Bhagwa 1 kg,Fruits,,NISHA Fresh,,kg,1 kg,153.0,180,0,5,25,,,yes,yes
+FRU-006,NISHA Select Apple Shimla 1 kg,Fruits,,NISHA Select,,kg,1 kg,198.05,233,0,5,25,,,yes,yes
+FRU-007,NISHA Select Banana Robusta 1 dozen,Fruits,,NISHA Select,,kg,1 dozen,54.4,64,0,5,25,,,yes,yes
+FRU-008,NISHA Select Orange Nagpur 1 kg,Fruits,,NISHA Select,,kg,1 kg,99.45,117,0,5,25,,,yes,yes
+FRU-009,NISHA Select Grapes Green Seedless 500 g,Fruits,,NISHA Select,,kg,500 g,62.9,74,0,5,25,,,yes,yes
+FRU-010,NISHA Select Pomegranate Bhagwa 1 kg,Fruits,,NISHA Select,,kg,1 kg,162.35,191,0,5,25,,,yes,yes
+FRU-011,NISHA Premium Apple Shimla 1 kg,Fruits,,NISHA Premium,,kg,1 kg,175.95,207,0,5,25,,,yes,yes
+FRU-012,NISHA Premium Banana Robusta 1 dozen,Fruits,,NISHA Premium,,kg,1 dozen,47.6,56,0,5,25,,,yes,yes
+FRU-013,NISHA Premium Orange Nagpur 1 kg,Fruits,,NISHA Premium,,kg,1 kg,87.55,103,0,5,25,,,yes,yes
+FRU-014,NISHA Premium Grapes Green Seedless 500 g,Fruits,,NISHA Premium,,kg,500 g,56.1,66,0,5,25,,,yes,yes
+FRU-015,NISHA Premium Pomegranate Bhagwa 1 kg,Fruits,,NISHA Premium,,kg,1 kg,143.65,169,0,5,25,,,yes,yes
+FRU-016,NISHA Organic Apple Shimla 1 kg,Fruits,,NISHA Organic,,kg,1 kg,209.1,246,0,5,25,,,yes,yes
+FRU-017,NISHA Organic Banana Robusta 1 dozen,Fruits,,NISHA Organic,,kg,1 dozen,56.95,67,0,5,25,,,yes,yes
+FRU-018,NISHA Organic Orange Nagpur 1 kg,Fruits,,NISHA Organic,,kg,1 kg,104.55,123,0,5,25,,,yes,yes
+FRU-019,NISHA Organic Grapes Green Seedless 500 g,Fruits,,NISHA Organic,,kg,500 g,66.3,78,0,5,25,,,yes,yes
+FRU-020,NISHA Organic Pomegranate Bhagwa 1 kg,Fruits,,NISHA Organic,,kg,1 kg,171.7,202,0,5,25,,,yes,yes
+FRU-021,NISHA Value Apple Shimla 1 kg,Fruits,,NISHA Value,,kg,1 kg,168.3,198,0,5,25,,,yes,yes
+FRU-022,NISHA Value Banana Robusta 1 dozen,Fruits,,NISHA Value,,kg,1 dozen,45.9,54,0,5,25,,,yes,yes
+FRU-023,NISHA Value Orange Nagpur 1 kg,Fruits,,NISHA Value,,kg,1 kg,84.15,99,0,5,25,,,yes,yes
+FRU-024,NISHA Value Grapes Green Seedless 500 g,Fruits,,NISHA Value,,kg,500 g,53.55,63,0,5,25,,,yes,yes
+FRU-025,NISHA Value Pomegranate Bhagwa 1 kg,Fruits,,NISHA Value,,kg,1 kg,137.7,162,0,5,25,,,yes,yes
+VEG-001,NISHA Fresh Tomato Hybrid 1 kg,Vegetables,,NISHA Fresh,,kg,1 kg,34.0,40,0,5,25,,,yes,yes
+VEG-002,NISHA Fresh Onion Red 1 kg,Vegetables,,NISHA Fresh,,kg,1 kg,29.75,35,0,5,25,,,yes,yes
+VEG-003,NISHA Fresh Potato 1 kg,Vegetables,,NISHA Fresh,,kg,1 kg,32.3,38,0,5,25,,,yes,yes
+VEG-004,NISHA Fresh Carrot Ooty 1 kg,Vegetables,,NISHA Fresh,,kg,1 kg,51.0,60,0,5,25,,,yes,yes
+VEG-005,NISHA Fresh Beans French 500 g,Vegetables,,NISHA Fresh,,kg,500 g,34.0,40,0,5,25,,,yes,yes
+VEG-006,NISHA Select Tomato Hybrid 1 kg,Vegetables,,NISHA Select,,kg,1 kg,35.7,42,0,5,25,,,yes,yes
+VEG-007,NISHA Select Onion Red 1 kg,Vegetables,,NISHA Select,,kg,1 kg,31.45,37,0,5,25,,,yes,yes
+VEG-008,NISHA Select Potato 1 kg,Vegetables,,NISHA Select,,kg,1 kg,34.0,40,0,5,25,,,yes,yes
+VEG-009,NISHA Select Carrot Ooty 1 kg,Vegetables,,NISHA Select,,kg,1 kg,54.4,64,0,5,25,,,yes,yes
+VEG-010,NISHA Select Beans French 500 g,Vegetables,,NISHA Select,,kg,500 g,35.7,42,0,5,25,,,yes,yes
+VEG-011,NISHA Premium Tomato Hybrid 1 kg,Vegetables,,NISHA Premium,,kg,1 kg,32.3,38,0,5,25,,,yes,yes
+VEG-012,NISHA Premium Onion Red 1 kg,Vegetables,,NISHA Premium,,kg,1 kg,28.05,33,0,5,25,,,yes,yes
+VEG-013,NISHA Premium Potato 1 kg,Vegetables,,NISHA Premium,,kg,1 kg,30.6,36,0,5,25,,,yes,yes
+VEG-014,NISHA Premium Carrot Ooty 1 kg,Vegetables,,NISHA Premium,,kg,1 kg,47.6,56,0,5,25,,,yes,yes
+VEG-015,NISHA Premium Beans French 500 g,Vegetables,,NISHA Premium,,kg,500 g,32.3,38,0,5,25,,,yes,yes
+VEG-016,NISHA Organic Tomato Hybrid 1 kg,Vegetables,,NISHA Organic,,kg,1 kg,38.25,45,0,5,25,,,yes,yes
+VEG-017,NISHA Organic Onion Red 1 kg,Vegetables,,NISHA Organic,,kg,1 kg,33.15,39,0,5,25,,,yes,yes
+VEG-018,NISHA Organic Potato 1 kg,Vegetables,,NISHA Organic,,kg,1 kg,36.55,43,0,5,25,,,yes,yes
+VEG-019,NISHA Organic Carrot Ooty 1 kg,Vegetables,,NISHA Organic,,kg,1 kg,56.95,67,0,5,25,,,yes,yes
+VEG-020,NISHA Organic Beans French 500 g,Vegetables,,NISHA Organic,,kg,500 g,38.25,45,0,5,25,,,yes,yes
+VEG-021,NISHA Value Tomato Hybrid 1 kg,Vegetables,,NISHA Value,,kg,1 kg,30.6,36,0,5,25,,,yes,yes
+VEG-022,NISHA Value Onion Red 1 kg,Vegetables,,NISHA Value,,kg,1 kg,27.2,32,0,5,25,,,yes,yes
+VEG-023,NISHA Value Potato 1 kg,Vegetables,,NISHA Value,,kg,1 kg,28.9,34,0,5,25,,,yes,yes
+VEG-024,NISHA Value Carrot Ooty 1 kg,Vegetables,,NISHA Value,,kg,1 kg,45.9,54,0,5,25,,,yes,yes
+VEG-025,NISHA Value Beans French 500 g,Vegetables,,NISHA Value,,kg,500 g,30.6,36,0,5,25,,,yes,yes
+RIC-001,India Gate Basmati Rice 1 kg,Rice,,India Gate,,pack,1 kg,102.0,120,5,10,40,,,yes,yes
+RIC-002,India Gate Basmati Rice 5 kg,Rice,,India Gate,,pack,5 kg,476.0,560,5,10,40,,,yes,yes
+RIC-003,India Gate Brown Rice 1 kg,Rice,,India Gate,,pack,1 kg,80.75,95,5,10,40,,,yes,yes
+RIC-004,India Gate Sona Masoori Rice 5 kg,Rice,,India Gate,,pack,5 kg,255.0,300,5,10,40,,,yes,yes
+RIC-005,India Gate Idli Rice 1 kg,Rice,,India Gate,,pack,1 kg,46.75,55,5,10,40,,,yes,yes
+RIC-006,Daawat Basmati Rice 1 kg,Rice,,Daawat,,pack,1 kg,107.95,127,5,10,40,,,yes,yes
+RIC-007,Daawat Basmati Rice 5 kg,Rice,,Daawat,,pack,5 kg,504.9,594,5,10,40,,,yes,yes
+RIC-008,Daawat Brown Rice 1 kg,Rice,,Daawat,,pack,1 kg,85.85,101,5,10,40,,,yes,yes
+RIC-009,Daawat Sona Masoori Rice 5 kg,Rice,,Daawat,,pack,5 kg,270.3,318,5,10,40,,,yes,yes
+RIC-010,Daawat Idli Rice 1 kg,Rice,,Daawat,,pack,1 kg,49.3,58,5,10,40,,,yes,yes
+RIC-011,Kohinoor Basmati Rice 1 kg,Rice,,Kohinoor,,pack,1 kg,96.05,113,5,10,40,,,yes,yes
+RIC-012,Kohinoor Basmati Rice 5 kg,Rice,,Kohinoor,,pack,5 kg,447.1,526,5,10,40,,,yes,yes
+RIC-013,Kohinoor Brown Rice 1 kg,Rice,,Kohinoor,,pack,1 kg,75.65,89,5,10,40,,,yes,yes
+RIC-014,Kohinoor Sona Masoori Rice 5 kg,Rice,,Kohinoor,,pack,5 kg,239.7,282,5,10,40,,,yes,yes
+RIC-015,Kohinoor Idli Rice 1 kg,Rice,,Kohinoor,,pack,1 kg,44.2,52,5,10,40,,,yes,yes
+RIC-016,Fortune Basmati Rice 1 kg,Rice,,Fortune,,pack,1 kg,113.9,134,5,10,40,,,yes,yes
+RIC-017,Fortune Basmati Rice 5 kg,Rice,,Fortune,,pack,5 kg,532.95,627,5,10,40,,,yes,yes
+RIC-018,Fortune Brown Rice 1 kg,Rice,,Fortune,,pack,1 kg,90.1,106,5,10,40,,,yes,yes
+RIC-019,Fortune Sona Masoori Rice 5 kg,Rice,,Fortune,,pack,5 kg,285.6,336,5,10,40,,,yes,yes
+RIC-020,Fortune Idli Rice 1 kg,Rice,,Fortune,,pack,1 kg,52.7,62,5,10,40,,,yes,yes
+RIC-021,24 Mantra Organic Basmati Rice 1 kg,Rice,,24 Mantra Organic,,pack,1 kg,91.8,108,5,10,40,,,yes,yes
+RIC-022,24 Mantra Organic Basmati Rice 5 kg,Rice,,24 Mantra Organic,,pack,5 kg,428.4,504,5,10,40,,,yes,yes
+RIC-023,24 Mantra Organic Brown Rice 1 kg,Rice,,24 Mantra Organic,,pack,1 kg,73.1,86,5,10,40,,,yes,yes
+RIC-024,24 Mantra Organic Sona Masoori Rice 5 kg,Rice,,24 Mantra Organic,,pack,5 kg,229.5,270,5,10,40,,,yes,yes
+RIC-025,24 Mantra Organic Idli Rice 1 kg,Rice,,24 Mantra Organic,,pack,1 kg,42.5,50,5,10,40,,,yes,yes
+GRN-001,Tata Sampann Toor Dal 1 kg,Grains and Pulses,,Tata Sampann,,pack,1 kg,136.0,160,0,10,40,,,yes,yes
+GRN-002,Tata Sampann Moong Dal 1 kg,Grains and Pulses,,Tata Sampann,,pack,1 kg,110.5,130,0,10,40,,,yes,yes
+GRN-003,Tata Sampann Urad Dal 1 kg,Grains and Pulses,,Tata Sampann,,pack,1 kg,119.0,140,0,10,40,,,yes,yes
+GRN-004,Tata Sampann Chana Dal 1 kg,Grains and Pulses,,Tata Sampann,,pack,1 kg,89.25,105,0,10,40,,,yes,yes
+GRN-005,Tata Sampann Wheat Atta 5 kg,Grains and Pulses,,Tata Sampann,,pack,5 kg,204.0,240,0,10,40,,,yes,yes
+GRN-006,24 Mantra Organic Toor Dal 1 kg,Grains and Pulses,,24 Mantra Organic,,pack,1 kg,144.5,170,0,10,40,,,yes,yes
+GRN-007,24 Mantra Organic Moong Dal 1 kg,Grains and Pulses,,24 Mantra Organic,,pack,1 kg,117.3,138,0,10,40,,,yes,yes
+GRN-008,24 Mantra Organic Urad Dal 1 kg,Grains and Pulses,,24 Mantra Organic,,pack,1 kg,125.8,148,0,10,40,,,yes,yes
+GRN-009,24 Mantra Organic Chana Dal 1 kg,Grains and Pulses,,24 Mantra Organic,,pack,1 kg,94.35,111,0,10,40,,,yes,yes
+GRN-010,24 Mantra Organic Wheat Atta 5 kg,Grains and Pulses,,24 Mantra Organic,,pack,5 kg,215.9,254,0,10,40,,,yes,yes
+GRN-011,Organic Tattva Toor Dal 1 kg,Grains and Pulses,,Organic Tattva,,pack,1 kg,127.5,150,0,10,40,,,yes,yes
+GRN-012,Organic Tattva Moong Dal 1 kg,Grains and Pulses,,Organic Tattva,,pack,1 kg,103.7,122,0,10,40,,,yes,yes
+GRN-013,Organic Tattva Urad Dal 1 kg,Grains and Pulses,,Organic Tattva,,pack,1 kg,112.2,132,0,10,40,,,yes,yes
+GRN-014,Organic Tattva Chana Dal 1 kg,Grains and Pulses,,Organic Tattva,,pack,1 kg,84.15,99,0,10,40,,,yes,yes
+GRN-015,Organic Tattva Wheat Atta 5 kg,Grains and Pulses,,Organic Tattva,,pack,5 kg,192.1,226,0,10,40,,,yes,yes
+GRN-016,Aashirvaad Toor Dal 1 kg,Grains and Pulses,,Aashirvaad,,pack,1 kg,152.15,179,0,10,40,,,yes,yes
+GRN-017,Aashirvaad Moong Dal 1 kg,Grains and Pulses,,Aashirvaad,,pack,1 kg,124.1,146,0,10,40,,,yes,yes
+GRN-018,Aashirvaad Urad Dal 1 kg,Grains and Pulses,,Aashirvaad,,pack,1 kg,133.45,157,0,10,40,,,yes,yes
+GRN-019,Aashirvaad Chana Dal 1 kg,Grains and Pulses,,Aashirvaad,,pack,1 kg,100.3,118,0,10,40,,,yes,yes
+GRN-020,Aashirvaad Wheat Atta 5 kg,Grains and Pulses,,Aashirvaad,,pack,5 kg,228.65,269,0,10,40,,,yes,yes
+GRN-021,Fortune Toor Dal 1 kg,Grains and Pulses,,Fortune,,pack,1 kg,122.4,144,0,10,40,,,yes,yes
+GRN-022,Fortune Moong Dal 1 kg,Grains and Pulses,,Fortune,,pack,1 kg,99.45,117,0,10,40,,,yes,yes
+GRN-023,Fortune Urad Dal 1 kg,Grains and Pulses,,Fortune,,pack,1 kg,107.1,126,0,10,40,,,yes,yes
+GRN-024,Fortune Chana Dal 1 kg,Grains and Pulses,,Fortune,,pack,1 kg,79.9,94,0,10,40,,,yes,yes
+GRN-025,Fortune Wheat Atta 5 kg,Grains and Pulses,,Fortune,,pack,5 kg,183.6,216,0,10,40,,,yes,yes
+OIL-001,Fortune Sunflower Oil 1 L,Cooking Oils,,Fortune,,pack,1 L,123.25,145,5,10,40,,,yes,yes
+OIL-002,Fortune Sunflower Oil 5 L,Cooking Oils,,Fortune,,pack,5 L,595.0,700,5,10,40,,,yes,yes
+OIL-003,Fortune Groundnut Oil 1 L,Cooking Oils,,Fortune,,pack,1 L,182.75,215,5,10,40,,,yes,yes
+OIL-004,Fortune Rice Bran Oil 1 L,Cooking Oils,,Fortune,,pack,1 L,127.5,150,5,10,40,,,yes,yes
+OIL-005,Fortune Gingelly Oil 500 ml,Cooking Oils,,Fortune,,pack,500 ml,195.5,230,5,10,40,,,yes,yes
+OIL-006,Saffola Sunflower Oil 1 L,Cooking Oils,,Saffola,,pack,1 L,130.9,154,5,10,40,,,yes,yes
+OIL-007,Saffola Sunflower Oil 5 L,Cooking Oils,,Saffola,,pack,5 L,630.7,742,5,10,40,,,yes,yes
+OIL-008,Saffola Groundnut Oil 1 L,Cooking Oils,,Saffola,,pack,1 L,193.8,228,5,10,40,,,yes,yes
+OIL-009,Saffola Rice Bran Oil 1 L,Cooking Oils,,Saffola,,pack,1 L,135.15,159,5,10,40,,,yes,yes
+OIL-010,Saffola Gingelly Oil 500 ml,Cooking Oils,,Saffola,,pack,500 ml,207.4,244,5,10,40,,,yes,yes
+OIL-011,Sundrop Sunflower Oil 1 L,Cooking Oils,,Sundrop,,pack,1 L,115.6,136,5,10,40,,,yes,yes
+OIL-012,Sundrop Sunflower Oil 5 L,Cooking Oils,,Sundrop,,pack,5 L,559.3,658,5,10,40,,,yes,yes
+OIL-013,Sundrop Groundnut Oil 1 L,Cooking Oils,,Sundrop,,pack,1 L,171.7,202,5,10,40,,,yes,yes
+OIL-014,Sundrop Rice Bran Oil 1 L,Cooking Oils,,Sundrop,,pack,1 L,119.85,141,5,10,40,,,yes,yes
+OIL-015,Sundrop Gingelly Oil 500 ml,Cooking Oils,,Sundrop,,pack,500 ml,183.6,216,5,10,40,,,yes,yes
+OIL-016,Dhara Sunflower Oil 1 L,Cooking Oils,,Dhara,,pack,1 L,137.7,162,5,10,40,,,yes,yes
+OIL-017,Dhara Sunflower Oil 5 L,Cooking Oils,,Dhara,,pack,5 L,666.4,784,5,10,40,,,yes,yes
+OIL-018,Dhara Groundnut Oil 1 L,Cooking Oils,,Dhara,,pack,1 L,204.85,241,5,10,40,,,yes,yes
+OIL-019,Dhara Rice Bran Oil 1 L,Cooking Oils,,Dhara,,pack,1 L,142.8,168,5,10,40,,,yes,yes
+OIL-020,Dhara Gingelly Oil 500 ml,Cooking Oils,,Dhara,,pack,500 ml,219.3,258,5,10,40,,,yes,yes
+OIL-021,Gemini Sunflower Oil 1 L,Cooking Oils,,Gemini,,pack,1 L,110.5,130,5,10,40,,,yes,yes
+OIL-022,Gemini Sunflower Oil 5 L,Cooking Oils,,Gemini,,pack,5 L,535.5,630,5,10,40,,,yes,yes
+OIL-023,Gemini Groundnut Oil 1 L,Cooking Oils,,Gemini,,pack,1 L,164.9,194,5,10,40,,,yes,yes
+OIL-024,Gemini Rice Bran Oil 1 L,Cooking Oils,,Gemini,,pack,1 L,114.75,135,5,10,40,,,yes,yes
+OIL-025,Gemini Gingelly Oil 500 ml,Cooking Oils,,Gemini,,pack,500 ml,175.95,207,5,10,40,,,yes,yes
+ESS-001,Tata Sampann Turmeric Powder 100 g,Cooking Essentials,,Tata Sampann,,pack,100 g,29.75,35,5,10,40,,,yes,yes
+ESS-002,Tata Sampann Red Chilli Powder 200 g,Cooking Essentials,,Tata Sampann,,pack,200 g,46.75,55,5,10,40,,,yes,yes
+ESS-003,Tata Sampann Coriander Powder 200 g,Cooking Essentials,,Tata Sampann,,pack,200 g,38.25,45,5,10,40,,,yes,yes
+ESS-004,Tata Sampann Sambar Powder 200 g,Cooking Essentials,,Tata Sampann,,pack,200 g,55.25,65,5,10,40,,,yes,yes
+ESS-005,Tata Sampann Garam Masala 100 g,Cooking Essentials,,Tata Sampann,,pack,100 g,63.75,75,5,10,40,,,yes,yes
+ESS-006,Aachi Turmeric Powder 100 g,Cooking Essentials,,Aachi,,pack,100 g,31.45,37,5,10,40,,,yes,yes
+ESS-007,Aachi Red Chilli Powder 200 g,Cooking Essentials,,Aachi,,pack,200 g,49.3,58,5,10,40,,,yes,yes
+ESS-008,Aachi Coriander Powder 200 g,Cooking Essentials,,Aachi,,pack,200 g,40.8,48,5,10,40,,,yes,yes
+ESS-009,Aachi Sambar Powder 200 g,Cooking Essentials,,Aachi,,pack,200 g,58.65,69,5,10,40,,,yes,yes
+ESS-010,Aachi Garam Masala 100 g,Cooking Essentials,,Aachi,,pack,100 g,68.0,80,5,10,40,,,yes,yes
+ESS-011,MTR Turmeric Powder 100 g,Cooking Essentials,,MTR,,pack,100 g,28.05,33,5,10,40,,,yes,yes
+ESS-012,MTR Red Chilli Powder 200 g,Cooking Essentials,,MTR,,pack,200 g,44.2,52,5,10,40,,,yes,yes
+ESS-013,MTR Coriander Powder 200 g,Cooking Essentials,,MTR,,pack,200 g,35.7,42,5,10,40,,,yes,yes
+ESS-014,MTR Sambar Powder 200 g,Cooking Essentials,,MTR,,pack,200 g,51.85,61,5,10,40,,,yes,yes
+ESS-015,MTR Garam Masala 100 g,Cooking Essentials,,MTR,,pack,100 g,59.5,70,5,10,40,,,yes,yes
+ESS-016,Everest Turmeric Powder 100 g,Cooking Essentials,,Everest,,pack,100 g,33.15,39,5,10,40,,,yes,yes
+ESS-017,Everest Red Chilli Powder 200 g,Cooking Essentials,,Everest,,pack,200 g,52.7,62,5,10,40,,,yes,yes
+ESS-018,Everest Coriander Powder 200 g,Cooking Essentials,,Everest,,pack,200 g,42.5,50,5,10,40,,,yes,yes
+ESS-019,Everest Sambar Powder 200 g,Cooking Essentials,,Everest,,pack,200 g,62.05,73,5,10,40,,,yes,yes
+ESS-020,Everest Garam Masala 100 g,Cooking Essentials,,Everest,,pack,100 g,71.4,84,5,10,40,,,yes,yes
+ESS-021,Catch Turmeric Powder 100 g,Cooking Essentials,,Catch,,pack,100 g,27.2,32,5,10,40,,,yes,yes
+ESS-022,Catch Red Chilli Powder 200 g,Cooking Essentials,,Catch,,pack,200 g,42.5,50,5,10,40,,,yes,yes
+ESS-023,Catch Coriander Powder 200 g,Cooking Essentials,,Catch,,pack,200 g,34.0,40,5,10,40,,,yes,yes
+ESS-024,Catch Sambar Powder 200 g,Cooking Essentials,,Catch,,pack,200 g,49.3,58,5,10,40,,,yes,yes
+ESS-025,Catch Garam Masala 100 g,Cooking Essentials,,Catch,,pack,100 g,57.8,68,5,10,40,,,yes,yes
+SNK-001,Lay's Masala Chips 50 g,Snacks,,Lay's,,pack,50 g,17.0,20,12,10,40,,,yes,yes
+SNK-002,Lay's Salted Chips 50 g,Snacks,,Lay's,,pack,50 g,17.0,20,12,10,40,,,yes,yes
+SNK-003,Lay's Namkeen Mixture 200 g,Snacks,,Lay's,,pack,200 g,42.5,50,12,10,40,,,yes,yes
+SNK-004,Lay's Aloo Bhujia 200 g,Snacks,,Lay's,,pack,200 g,46.75,55,12,10,40,,,yes,yes
+SNK-005,Lay's Crunchy Puffs 90 g,Snacks,,Lay's,,pack,90 g,17.0,20,12,10,40,,,yes,yes
+SNK-006,Kurkure Masala Chips 50 g,Snacks,,Kurkure,,pack,50 g,17.85,21,12,10,40,,,yes,yes
+SNK-007,Kurkure Salted Chips 50 g,Snacks,,Kurkure,,pack,50 g,17.85,21,12,10,40,,,yes,yes
+SNK-008,Kurkure Namkeen Mixture 200 g,Snacks,,Kurkure,,pack,200 g,45.05,53,12,10,40,,,yes,yes
+SNK-009,Kurkure Aloo Bhujia 200 g,Snacks,,Kurkure,,pack,200 g,49.3,58,12,10,40,,,yes,yes
+SNK-010,Kurkure Crunchy Puffs 90 g,Snacks,,Kurkure,,pack,90 g,17.85,21,12,10,40,,,yes,yes
+SNK-011,Bingo Masala Chips 50 g,Snacks,,Bingo,,pack,50 g,16.15,19,12,10,40,,,yes,yes
+SNK-012,Bingo Salted Chips 50 g,Snacks,,Bingo,,pack,50 g,16.15,19,12,10,40,,,yes,yes
+SNK-013,Bingo Namkeen Mixture 200 g,Snacks,,Bingo,,pack,200 g,39.95,47,12,10,40,,,yes,yes
+SNK-014,Bingo Aloo Bhujia 200 g,Snacks,,Bingo,,pack,200 g,44.2,52,12,10,40,,,yes,yes
+SNK-015,Bingo Crunchy Puffs 90 g,Snacks,,Bingo,,pack,90 g,16.15,19,12,10,40,,,yes,yes
+SNK-016,Haldiram's Masala Chips 50 g,Snacks,,Haldiram's,,pack,50 g,18.7,22,12,10,40,,,yes,yes
+SNK-017,Haldiram's Salted Chips 50 g,Snacks,,Haldiram's,,pack,50 g,18.7,22,12,10,40,,,yes,yes
+SNK-018,Haldiram's Namkeen Mixture 200 g,Snacks,,Haldiram's,,pack,200 g,47.6,56,12,10,40,,,yes,yes
+SNK-019,Haldiram's Aloo Bhujia 200 g,Snacks,,Haldiram's,,pack,200 g,52.7,62,12,10,40,,,yes,yes
+SNK-020,Haldiram's Crunchy Puffs 90 g,Snacks,,Haldiram's,,pack,90 g,18.7,22,12,10,40,,,yes,yes
+SNK-021,Balaji Masala Chips 50 g,Snacks,,Balaji,,pack,50 g,15.3,18,12,10,40,,,yes,yes
+SNK-022,Balaji Salted Chips 50 g,Snacks,,Balaji,,pack,50 g,15.3,18,12,10,40,,,yes,yes
+SNK-023,Balaji Namkeen Mixture 200 g,Snacks,,Balaji,,pack,200 g,38.25,45,12,10,40,,,yes,yes
+SNK-024,Balaji Aloo Bhujia 200 g,Snacks,,Balaji,,pack,200 g,42.5,50,12,10,40,,,yes,yes
+SNK-025,Balaji Crunchy Puffs 90 g,Snacks,,Balaji,,pack,90 g,15.3,18,12,10,40,,,yes,yes
+BIS-001,Parle Glucose Biscuit 100 g,Biscuits,,Parle,,pack,100 g,8.5,10,18,10,40,,,yes,yes
+BIS-002,Parle Cream Biscuit 100 g,Biscuits,,Parle,,pack,100 g,21.25,25,18,10,40,,,yes,yes
+BIS-003,Parle Butter Cookies 150 g,Biscuits,,Parle,,pack,150 g,25.5,30,18,10,40,,,yes,yes
+BIS-004,Parle Salted Cracker Biscuit 100 g,Biscuits,,Parle,,pack,100 g,17.0,20,18,10,40,,,yes,yes
+BIS-005,Parle Marie Biscuit 250 g,Biscuits,,Parle,,pack,250 g,34.0,40,18,10,40,,,yes,yes
+BIS-006,Britannia Glucose Biscuit 100 g,Biscuits,,Britannia,,pack,100 g,9.35,11,18,10,40,,,yes,yes
+BIS-007,Britannia Cream Biscuit 100 g,Biscuits,,Britannia,,pack,100 g,22.1,26,18,10,40,,,yes,yes
+BIS-008,Britannia Butter Cookies 150 g,Biscuits,,Britannia,,pack,150 g,27.2,32,18,10,40,,,yes,yes
+BIS-009,Britannia Salted Cracker Biscuit 100 g,Biscuits,,Britannia,,pack,100 g,17.85,21,18,10,40,,,yes,yes
+BIS-010,Britannia Marie Biscuit 250 g,Biscuits,,Britannia,,pack,250 g,35.7,42,18,10,40,,,yes,yes
+BIS-011,Sunfeast Glucose Biscuit 100 g,Biscuits,,Sunfeast,,pack,100 g,7.65,9,18,10,40,,,yes,yes
+BIS-012,Sunfeast Cream Biscuit 100 g,Biscuits,,Sunfeast,,pack,100 g,20.4,24,18,10,40,,,yes,yes
+BIS-013,Sunfeast Butter Cookies 150 g,Biscuits,,Sunfeast,,pack,150 g,23.8,28,18,10,40,,,yes,yes
+BIS-014,Sunfeast Salted Cracker Biscuit 100 g,Biscuits,,Sunfeast,,pack,100 g,16.15,19,18,10,40,,,yes,yes
+BIS-015,Sunfeast Marie Biscuit 250 g,Biscuits,,Sunfeast,,pack,250 g,32.3,38,18,10,40,,,yes,yes
+BIS-016,Mondelez Glucose Biscuit 100 g,Biscuits,,Mondelez,,pack,100 g,9.35,11,18,10,40,,,yes,yes
+BIS-017,Mondelez Cream Biscuit 100 g,Biscuits,,Mondelez,,pack,100 g,23.8,28,18,10,40,,,yes,yes
+BIS-018,Mondelez Butter Cookies 150 g,Biscuits,,Mondelez,,pack,150 g,28.9,34,18,10,40,,,yes,yes
+BIS-019,Mondelez Salted Cracker Biscuit 100 g,Biscuits,,Mondelez,,pack,100 g,18.7,22,18,10,40,,,yes,yes
+BIS-020,Mondelez Marie Biscuit 250 g,Biscuits,,Mondelez,,pack,250 g,38.25,45,18,10,40,,,yes,yes
+BIS-021,Unibic Glucose Biscuit 100 g,Biscuits,,Unibic,,pack,100 g,7.65,9,18,10,40,,,yes,yes
+BIS-022,Unibic Cream Biscuit 100 g,Biscuits,,Unibic,,pack,100 g,18.7,22,18,10,40,,,yes,yes
+BIS-023,Unibic Butter Cookies 150 g,Biscuits,,Unibic,,pack,150 g,22.95,27,18,10,40,,,yes,yes
+BIS-024,Unibic Salted Cracker Biscuit 100 g,Biscuits,,Unibic,,pack,100 g,15.3,18,18,10,40,,,yes,yes
+BIS-025,Unibic Marie Biscuit 250 g,Biscuits,,Unibic,,pack,250 g,30.6,36,18,10,40,,,yes,yes
+DAI-001,Aavin Toned Milk 500 ml,Dairy Products,,Aavin,,pack,500 ml,21.25,25,0,15,50,,,yes,yes
+DAI-002,Aavin Curd 400 g,Dairy Products,,Aavin,,pack,400 g,32.3,38,0,15,50,,,yes,yes
+DAI-003,Aavin Butter 100 g,Dairy Products,,Aavin,,pack,100 g,49.3,58,0,15,50,,,yes,yes
+DAI-004,Aavin Paneer 200 g,Dairy Products,,Aavin,,pack,200 g,72.25,85,0,15,50,,,yes,yes
+DAI-005,Aavin Ghee 200 ml,Dairy Products,,Aavin,,pack,200 ml,119.0,140,0,15,50,,,yes,yes
+DAI-006,Amul Toned Milk 500 ml,Dairy Products,,Amul,,pack,500 ml,22.1,26,0,15,50,,,yes,yes
+DAI-007,Amul Curd 400 g,Dairy Products,,Amul,,pack,400 g,34.0,40,0,15,50,,,yes,yes
+DAI-008,Amul Butter 100 g,Dairy Products,,Amul,,pack,100 g,51.85,61,0,15,50,,,yes,yes
+DAI-009,Amul Paneer 200 g,Dairy Products,,Amul,,pack,200 g,76.5,90,0,15,50,,,yes,yes
+DAI-010,Amul Ghee 200 ml,Dairy Products,,Amul,,pack,200 ml,125.8,148,0,15,50,,,yes,yes
+DAI-011,Heritage Toned Milk 500 ml,Dairy Products,,Heritage,,pack,500 ml,20.4,24,0,15,50,,,yes,yes
+DAI-012,Heritage Curd 400 g,Dairy Products,,Heritage,,pack,400 g,30.6,36,0,15,50,,,yes,yes
+DAI-013,Heritage Butter 100 g,Dairy Products,,Heritage,,pack,100 g,46.75,55,0,15,50,,,yes,yes
+DAI-014,Heritage Paneer 200 g,Dairy Products,,Heritage,,pack,200 g,68.0,80,0,15,50,,,yes,yes
+DAI-015,Heritage Ghee 200 ml,Dairy Products,,Heritage,,pack,200 ml,112.2,132,0,15,50,,,yes,yes
+DAI-016,Arokya Toned Milk 500 ml,Dairy Products,,Arokya,,pack,500 ml,23.8,28,0,15,50,,,yes,yes
+DAI-017,Arokya Curd 400 g,Dairy Products,,Arokya,,pack,400 g,36.55,43,0,15,50,,,yes,yes
+DAI-018,Arokya Butter 100 g,Dairy Products,,Arokya,,pack,100 g,55.25,65,0,15,50,,,yes,yes
+DAI-019,Arokya Paneer 200 g,Dairy Products,,Arokya,,pack,200 g,80.75,95,0,15,50,,,yes,yes
+DAI-020,Arokya Ghee 200 ml,Dairy Products,,Arokya,,pack,200 ml,133.45,157,0,15,50,,,yes,yes
+DAI-021,Nandini Toned Milk 500 ml,Dairy Products,,Nandini,,pack,500 ml,18.7,22,0,15,50,,,yes,yes
+DAI-022,Nandini Curd 400 g,Dairy Products,,Nandini,,pack,400 g,28.9,34,0,15,50,,,yes,yes
+DAI-023,Nandini Butter 100 g,Dairy Products,,Nandini,,pack,100 g,44.2,52,0,15,50,,,yes,yes
+DAI-024,Nandini Paneer 200 g,Dairy Products,,Nandini,,pack,200 g,64.6,76,0,15,50,,,yes,yes
+DAI-025,Nandini Ghee 200 ml,Dairy Products,,Nandini,,pack,200 ml,107.1,126,0,15,50,,,yes,yes
+PCR-001,Lux Bath Soap 100 g,Personal Care,,Lux,,pcs,100 g,34.0,40,18,10,40,,,yes,yes
+PCR-002,Lux Shampoo 340 ml,Personal Care,,Lux,,pcs,340 ml,161.5,190,18,10,40,,,yes,yes
+PCR-003,Lux Toothpaste 200 g,Personal Care,,Lux,,pcs,200 g,93.5,110,18,10,40,,,yes,yes
+PCR-004,Lux Body Lotion 200 ml,Personal Care,,Lux,,pcs,200 ml,153.0,180,18,10,40,,,yes,yes
+PCR-005,Lux Hair Oil 200 ml,Personal Care,,Lux,,pcs,200 ml,76.5,90,18,10,40,,,yes,yes
+PCR-006,Dettol Bath Soap 100 g,Personal Care,,Dettol,,pcs,100 g,35.7,42,18,10,40,,,yes,yes
+PCR-007,Dettol Shampoo 340 ml,Personal Care,,Dettol,,pcs,340 ml,170.85,201,18,10,40,,,yes,yes
+PCR-008,Dettol Toothpaste 200 g,Personal Care,,Dettol,,pcs,200 g,99.45,117,18,10,40,,,yes,yes
+PCR-009,Dettol Body Lotion 200 ml,Personal Care,,Dettol,,pcs,200 ml,162.35,191,18,10,40,,,yes,yes
+PCR-010,Dettol Hair Oil 200 ml,Personal Care,,Dettol,,pcs,200 ml,80.75,95,18,10,40,,,yes,yes
+PCR-011,Colgate Bath Soap 100 g,Personal Care,,Colgate,,pcs,100 g,32.3,38,18,10,40,,,yes,yes
+PCR-012,Colgate Shampoo 340 ml,Personal Care,,Colgate,,pcs,340 ml,152.15,179,18,10,40,,,yes,yes
+PCR-013,Colgate Toothpaste 200 g,Personal Care,,Colgate,,pcs,200 g,87.55,103,18,10,40,,,yes,yes
+PCR-014,Colgate Body Lotion 200 ml,Personal Care,,Colgate,,pcs,200 ml,143.65,169,18,10,40,,,yes,yes
+PCR-015,Colgate Hair Oil 200 ml,Personal Care,,Colgate,,pcs,200 ml,72.25,85,18,10,40,,,yes,yes
+PCR-016,Clinic Plus Bath Soap 100 g,Personal Care,,Clinic Plus,,pcs,100 g,38.25,45,18,10,40,,,yes,yes
+PCR-017,Clinic Plus Shampoo 340 ml,Personal Care,,Clinic Plus,,pcs,340 ml,181.05,213,18,10,40,,,yes,yes
+PCR-018,Clinic Plus Toothpaste 200 g,Personal Care,,Clinic Plus,,pcs,200 g,104.55,123,18,10,40,,,yes,yes
+PCR-019,Clinic Plus Body Lotion 200 ml,Personal Care,,Clinic Plus,,pcs,200 ml,171.7,202,18,10,40,,,yes,yes
+PCR-020,Clinic Plus Hair Oil 200 ml,Personal Care,,Clinic Plus,,pcs,200 ml,85.85,101,18,10,40,,,yes,yes
+PCR-021,Dove Bath Soap 100 g,Personal Care,,Dove,,pcs,100 g,30.6,36,18,10,40,,,yes,yes
+PCR-022,Dove Shampoo 340 ml,Personal Care,,Dove,,pcs,340 ml,145.35,171,18,10,40,,,yes,yes
+PCR-023,Dove Toothpaste 200 g,Personal Care,,Dove,,pcs,200 g,84.15,99,18,10,40,,,yes,yes
+PCR-024,Dove Body Lotion 200 ml,Personal Care,,Dove,,pcs,200 ml,137.7,162,18,10,40,,,yes,yes
+PCR-025,Dove Hair Oil 200 ml,Personal Care,,Dove,,pcs,200 ml,68.85,81,18,10,40,,,yes,yes

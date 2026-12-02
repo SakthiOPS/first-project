@@ -1,0 +1,198 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Role themes ----------
+   Colours are RGB triplets so Tailwind opacity (e.g. /20) works.
+   The role layout sets:  document.documentElement.dataset.theme = "admin" | "inspector" | "cashier"
+   --nisha-brand  main colour (buttons, active states)
+   --nisha-dark   deepest surface (sidebar, hero)
+   --nisha-soft   soft tint (selected rows, highlights)
+   --nisha-accent bright accent (glow, gradients)
+   --nisha-text   brand colour that is readable as text on white
+   --nisha-on     text colour on top of brand/accent buttons               */
+:root {
+  /* NISHA theme: GREEN + WHITE + YELLOW (single theme for every user) */
+  --nisha-brand: 22 138 69;     /* green - buttons, links, active states */
+  --nisha-dark: 6 43 22;        /* deep green - sidebar, headers */
+  --nisha-soft: 232 248 238;    /* soft green tint */
+  --nisha-accent: 255 201 60;   /* yellow accent */
+  --nisha-text: 20 108 55;      /* green readable on white */
+  --nisha-on: 255 255 255;      /* text on green buttons */
+
+  --orange: rgb(var(--nisha-accent));
+  --orange-dark: rgb(var(--nisha-brand));
+  --orange-soft: rgb(var(--nisha-soft));
+  --ink: #062b16;
+  --white: #ffffff;
+  --yellow: #ffc93c;
+  --blue: #bfe7ff;
+  --blue-dark: #0b6fa8;
+  --green: #c9f1d6;
+  --green-dark: #146c37;
+  --bg: #ffffff;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+html, body, #root { height: 100%; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  @apply font-sans font-medium text-slate-900 antialiased;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 6% 0%, rgba(22, 138, 69, 0.10) 0, transparent 38%),
+    radial-gradient(circle at 100% 12%, rgba(255, 201, 60, 0.22) 0, transparent 36%),
+    radial-gradient(circle at 55% 100%, rgba(22, 138, 69, 0.08) 0, transparent 40%);
+  background-attachment: fixed;
+}
+h1, h2, h3 { @apply font-display font-bold tracking-tight; }
+h1 { @apply text-2xl sm:text-3xl; }
+button, input, select { font: inherit; }
+::selection { background: rgb(var(--nisha-accent)); color: var(--ink); }
+h1, h2, h3, th, strong, b { font-weight: 700; }
+
+/* ---------- Animations (self-contained, no tailwind.config changes needed) ---------- */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slide-colors {
+  from { background-position: 0% 0; }
+  to { background-position: 300% 0; }
+}
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgb(var(--nisha-accent) / 0.45); }
+  50% { box-shadow: 0 0 0 10px rgb(var(--nisha-accent) / 0); }
+}
+@keyframes sweep {
+  from { transform: translateX(-120%) skewX(-20deg); }
+  to { transform: translateX(220%) skewX(-20deg); }
+}
+
+/* use: className="rise" style={{ "--d": "120ms" }}  or wrap a list in .stagger */
+.rise { animation: rise 0.6s var(--ease-out) both; animation-delay: var(--d, 0ms); }
+.stagger > * { animation: rise 0.55s var(--ease-out) both; }
+.stagger > *:nth-child(1) { animation-delay: 40ms; }
+.stagger > *:nth-child(2) { animation-delay: 110ms; }
+.stagger > *:nth-child(3) { animation-delay: 180ms; }
+.stagger > *:nth-child(4) { animation-delay: 250ms; }
+.stagger > *:nth-child(5) { animation-delay: 320ms; }
+.stagger > *:nth-child(6) { animation-delay: 390ms; }
+.stagger > *:nth-child(n + 7) { animation-delay: 460ms; }
+
+@layer components {
+  /* ---- Buttons ---- */
+  .btn {
+    @apply relative inline-flex min-h-[40px] select-none items-center justify-center overflow-hidden rounded-xl px-4 py-2 text-sm font-semibold shadow-sm transition duration-200 ease-out hover:-translate-y-0.5 hover:shadow-md active:translate-y-0 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50;
+  }
+  /* light sweep on hover, only for filled buttons */
+  .btn-primary::after,
+  .btn-dark::after {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 40%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+    transform: translateX(-120%) skewX(-20deg);
+    pointer-events: none;
+  }
+  .btn-primary:hover::after,
+  .btn-dark:hover::after { animation: sweep 0.7s ease-out; }
+
+  .btn-primary {
+    @apply font-bold focus-visible:ring-nisha-green;
+    color: rgb(var(--nisha-on));
+    background: linear-gradient(180deg, rgb(34 160 84), rgb(var(--nisha-brand)));
+    box-shadow: 0 8px 18px -8px rgb(var(--nisha-brand) / 0.8);
+  }
+  .btn-secondary {
+    @apply border border-slate-200 bg-white text-slate-800 font-bold hover:border-nisha-green hover:bg-nisha-green-soft hover:text-[rgb(var(--nisha-text))] focus-visible:ring-nisha-green;
+  }
+  .btn-dark {
+    @apply bg-nisha-green-dark text-white hover:brightness-125 focus-visible:ring-nisha-yellow;
+  }
+  .btn-success {
+    @apply border border-[#9bdcb2] bg-[#c9f1d6] text-[#146c37] hover:bg-[#b5ebc7] focus-visible:ring-[#146c37];
+  }
+  .btn-info {
+    @apply border border-[#92d2f5] bg-[#bfe7ff] text-[#0b6fa8] hover:bg-[#a9ddfb] focus-visible:ring-[#0b6fa8];
+  }
+  .btn-warn {
+    @apply bg-[#ffc93c] text-[#0a0a0a] hover:bg-[#ffd25f] focus-visible:ring-[#0a0a0a];
+  }
+  .btn-danger { @apply bg-gradient-to-b from-[#e0393e] to-nisha-red text-white shadow-glow-red focus-visible:ring-nisha-red; }
+
+  /* ---- Forms ---- */
+  .input {
+    @apply min-h-[42px] w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-[15px] shadow-sm transition duration-200 hover:border-slate-300 focus:border-nisha-green focus:outline-none focus:ring-4 focus:ring-nisha-green/20;
+  }
+  .label { @apply mb-1 block text-sm font-bold text-slate-800; }
+
+  /* ---- Cards & tiles ---- */
+  .card {
+    @apply animate-fade-up rounded-2xl border border-black/5 bg-white p-4 shadow-card transition duration-200 sm:p-5;
+  }
+  .card:hover { @apply shadow-lift; }
+  .tile { @apply relative overflow-hidden; }
+  .tile::after {
+    content: "";
+    @apply pointer-events-none absolute -right-6 -top-6 h-20 w-20 rounded-full bg-nisha-yellow/30 transition duration-300;
+  }
+  .tile:hover::after { transform: scale(1.35); }
+  .tile-orange { background: rgb(var(--nisha-soft)); border-color: rgb(var(--nisha-brand) / 0.30); }
+  .tile-blue { background: #e6f5ff; border-color: #bfe7ff; }
+  .tile-green { background: #e8f9ee; border-color: #c9f1d6; }
+  .tile-yellow { background: #fff6d6; border-color: #ffe08a; }
+  .tile-dark { background: rgb(var(--nisha-dark)); color: #fff; border-color: #0c5a2d; }
+
+  /* ---- Badges ---- */
+  .badge { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold; }
+  .badge-orange { @apply bg-nisha-green-soft text-[rgb(var(--nisha-text))]; }
+  .badge-blue { @apply bg-[#bfe7ff] text-[#0b6fa8]; }
+  .badge-green { @apply bg-[#c9f1d6] text-[#146c37]; }
+  .badge-yellow { @apply bg-[#ffc93c] text-[#0a0a0a]; }
+  .badge-dark { @apply bg-nisha-green-dark text-white; }
+
+  /* ---- Loading & pages ---- */
+  .skeleton {
+    @apply animate-shimmer rounded-lg bg-[length:200%_100%];
+    background-image: linear-gradient(90deg, rgb(var(--nisha-soft)) 25%, #ffffff 50%, rgb(var(--nisha-soft)) 75%);
+  }
+  .page { @apply animate-fade-up; }
+
+  /* ---- Login hero ---- */
+  .login-hero {
+    background:
+      radial-gradient(circle at 18% 12%, rgb(34 160 84 / 0.55), transparent 45%),
+      radial-gradient(circle at 88% 92%, rgba(255, 201, 60, 0.30), transparent 42%),
+      rgb(var(--nisha-dark));
+  }
+  .color-strip {
+    height: 6px;
+    background: linear-gradient(90deg, #168a45, #ffc93c, #ffffff, #ffc93c, #168a45);
+    background-size: 300% 100%;
+    animation: slide-colors 6s linear infinite;
+  }
+  .glow-ring { animation: glow-pulse 2.4s ease-out infinite; }
+}
+
+/* ---- tables: soft row hover ---- */
+tbody tr { transition: background-color 0.15s ease; }
+tbody tr:hover { background-color: rgb(var(--nisha-soft) / 0.6); }
+
+/* ---- printing: only the element with .print-area is printed ---- */
+.receipt { font-family: "Consolas", "Courier New", monospace; font-size: 11px; line-height: 1.35; color: #000; background: #fff; }
+.receipt-80 { width: 80mm; padding: 3mm; }
+.receipt-58 { width: 58mm; padding: 2mm; font-size: 10px; }
+.receipt .row { display: flex; justify-content: space-between; gap: 6px; }
+.receipt .rule { border-top: 1px dashed #000; margin: 4px 0; }
+.invoice-a4 { width: 210mm; min-height: 297mm; background: #fff; color: #1b1b1b; }
+@media print {
+  body * { visibility: hidden !important; }
+  .print-area, .print-area * { visibility: visible !important; }
+  .print-area { position: absolute !important; left: 0; top: 0; margin: 0 !important; box-shadow: none !important; transform: none !important; animation: none !important; }
+  .no-print { display: none !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
